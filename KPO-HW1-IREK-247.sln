@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZOO", "ZOO\ZOO.csproj", "{31F2DE9B-7FC9-4E6C-8D42-09C628683280}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ZOOTests", "ZOOTests\ZOOTests.csproj", "{247BFFB6-3B3D-4327-9522-4B3C7F45AA9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{31F2DE9B-7FC9-4E6C-8D42-09C628683280}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31F2DE9B-7FC9-4E6C-8D42-09C628683280}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31F2DE9B-7FC9-4E6C-8D42-09C628683280}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31F2DE9B-7FC9-4E6C-8D42-09C628683280}.Release|Any CPU.Build.0 = Release|Any CPU
+		{247BFFB6-3B3D-4327-9522-4B3C7F45AA9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{247BFFB6-3B3D-4327-9522-4B3C7F45AA9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{247BFFB6-3B3D-4327-9522-4B3C7F45AA9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{247BFFB6-3B3D-4327-9522-4B3C7F45AA9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

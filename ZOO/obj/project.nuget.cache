@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "CRm+YH5x0W8=",
+  "success": true,
+  "projectFilePath": "/Users/ireksakirov/RiderProjects/KPO-HW1-IREK-247/ZOO/ZOO.csproj",
+  "expectedPackageFiles": [
+    "/Users/ireksakirov/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.0-rc.2.25502.107/microsoft.extensions.dependencyinjection.10.0.0-rc.2.25502.107.nupkg.sha512",
+    "/Users/ireksakirov/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0-rc.2.25502.107/microsoft.extensions.dependencyinjection.abstractions.10.0.0-rc.2.25502.107.nupkg.sha512"
+  ],
+  "logs": []
+}
